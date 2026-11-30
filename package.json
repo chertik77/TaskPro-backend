@@ -20,17 +20,17 @@
     "schema": "./prisma"
   },
   "dependencies": {
-    "@better-auth/passkey": "^1.7.27",
-    "@better-auth/redis-storage": "^1.7.27",
+    "@better-auth/passkey": "^1.7.28",
+    "@better-auth/redis-storage": "^1.7.28",
     "@hono/node-server": "^2.1.11",
     "@hono/swagger-ui": "^0.6.2",
     "@hono/zod-openapi": "^1.6.3",
     "@prisma/client": "^6.19.3",
-    "better-auth": "^1.7.27",
+    "better-auth": "^1.7.28",
     "cloudinary": "^2.11.0",
-    "hono": "^4.13.19",
-    "ioredis": "^6.0.0",
-    "resend": "^6.39.0",
+    "hono": "^4.13.23",
+    "ioredis": "^6.1.0",
+    "resend": "^6.40.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -38,15 +38,15 @@
     "@commitlint/config-conventional": "^21.2.4",
     "@eslint/js": "^10.0.1",
     "@ianvs/prettier-plugin-sort-imports": "^4.7.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "eslint": "^10.15.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.1",
+    "lint-staged": "^17.6.2",
     "prettier": "^3.10.1",
     "prisma": "^6.19.3",
     "tsup": "^9.0.0",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.73.0"
+    "typescript-eslint": "^8.74.0"
   }
 }
